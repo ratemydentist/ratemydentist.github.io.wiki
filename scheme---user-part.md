@@ -1,0 +1,1 @@
+![](https://github.com/ratemydentist/ratemydentist.github.io/blob/master/images/scheme%20of%20the%20website%20-%20user%20part.png)
